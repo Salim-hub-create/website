@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+
+</head>
+
+<body>
+    <h1>Fortnite</h1>
+    <p>Fortnite is one of the most popular video games in the world, known for its fast-paced action, creative building
+        mechanics, and colorful style. Developed by Epic Games, it started as a survival game but quickly became famous
+        for its Battle Royale mode, where 100 players compete to be the last one standing. Fortnite stands out because
+        players can build structures instantly, adding a unique twist to traditional shooting games. Beyond gameplay,
+        it's also a social space where players can attend virtual concerts, complete challenges, and show off their
+        creative skills in modes like Creative and LEGO Fortnite.</p>
+
+    <!-- Link container so links stay above images and have spacing -->
+    <div class="links">
+        <a href="https://en.wikipedia.org/wiki/Fortnite">click here for more information about Fortnite</a><br>
+        <a
+            href="https://launcher-public-service-prod06.ol.epicgames.com/launcher/api/installer/download/EpicGamesLauncherInstaller.msi?productName=fortnite&trackingId=5f8e98f8a5564931925be7ac991f2665">click
+            here to download Fortnite</a>
+    </div>
+
+    <!-- Image moved below the links and made responsive -->Fortnite poster
+    <button onclick="changeColor()">Change Background</button>
+
+    <script>
+        function changeColor() {
+            // Generate a random color
+            const randomColor = '#' + Math.floor(Math.random() * 16777215).toString(16);
+            // Apply it to the page background
+            document.body.style.backgroundColor = randomColor;
+        }
+    </script>
+    <img class="poster"
+        src="https://m.media-amazon.com/images/M/MV5BMTZlMmIxM2EtN2Y4Zi00M2ZhLTk3NzgtNjJmZTU0MTQ3YjcwXkEyXkFqcGc@._V1_.jpg"
+        alt="Fortnite poster">
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.5;
+            padding: 16px
+        }
+
+        h1 {
+            color: aqua
+        }
+
+        .links {
+            margin-bottom: 16px
+        }
+
+        /* Make image responsive and ensure it doesn't overlap links */
+        img.poster {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            margin-top: 12px
+        }
+    </style>
+
+
+</body>
+
+</html>
